@@ -1,2 +1,5 @@
 mtga_db.py
+mtga_snapshot.sqlite3
+mtga_snapshot.sqlite3-shm
+mtga_snapshot.sqlite3-wal
 MTGA_Tracker_Analysis.ipynb
